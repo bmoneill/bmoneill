@@ -3,8 +3,11 @@
 Software developer in the Boston area. I work mostly on backend development and
 Unix-like systems administration, using C, Python, Go, and Bash.
 
-Former developer intern @ Edgescan, Jentic. Spring '27 developer intern @
-Analysis Group.
+## Professional Experience
+
+- **Analysis Group** — Incoming Software Developer
+- **Jentic** — Software Engineering
+- **Edgescan** — Full Stack Software Engineering
 
 ## Developer and command-line tools
 
